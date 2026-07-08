@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0402/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0402/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0402_001-T.yaml, hash: 'sha256:c99bf5d488cc66befc5b4a63f79340d470dec482fd79bde4e687a33a04b33822'}
+  - {seq: 2, filename: KR6t0402_002-T.yaml, hash: 'sha256:a9a3b892a87819f9ace5e357b5338f9cee07ea3e5eb4c2d1c7816a7ec4628fb9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0402_001-T.markers.yaml, hash: 'sha256:cf1b8c7ba260a618293e2df3ec772e6550786b13d77985e6ff5221d1e9cc927a'}
+  - {seq: 2, role: markers, filename: assets/KR6t0402_002-T.markers.yaml, hash: 'sha256:6f7ad75fd828b742af10cc7b2b9e4f477ce5deaf23c97cc18a7507f81f324fa3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7906
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6992
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0402_T_002-0262c19.h.2
+    span:
+    - body
+    - 0
+    - 6992
+  label: 報恩抄卷下
+  type: section
+  level: 2
+metadata:
+  title: 報恩抄
+  identifiers:
+    krp: KR6t0402
+    canon: T
+    vol: '84'
+    'no': '2691'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0402.xml
+  edition:
+    short: T
+hash: sha256:2f5e85c89f899d07b043983abbaad5f45c08686d4ca9f664e887c18d33ecc063
